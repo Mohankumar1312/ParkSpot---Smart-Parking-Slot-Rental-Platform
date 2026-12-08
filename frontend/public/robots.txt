@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /admin
+Disallow: /owner/
+Disallow: /bookings
+Disallow: /profile
+Allow: /
+Sitemap: https://parkspot.example.com/sitemap.xml
